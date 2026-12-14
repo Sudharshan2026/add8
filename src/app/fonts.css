@@ -1,0 +1,19 @@
+/* ARCO (Brand Book Display) */
+@font-face {
+  font-family: 'ARCO';
+  src:
+    url('../../public/fonts/ARCO.ttf') format('truetype'),
+    url('../../public/fonts/ARCO.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Patrick Hand (Brand Book Body & UI) */
+@font-face {
+  font-family: 'Patrick Hand';
+  src: url('../../public/fonts/patrick-hand-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

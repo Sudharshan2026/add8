@@ -1,0 +1,17 @@
+# Design mockups and review material: not used by the site
+/public/*-mockups
+/public/*-mockups-v2
+/public/*.pdf
+/docs
+/artifacts
+/tests
+/.agents
+/.claude
+/.codex
+/.impeccable
+/shared-conversation-*.md
+
+# Local environment files never ship
+.env
+.env.*
+/archive

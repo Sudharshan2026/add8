@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Environment and local state
+.env
+.env.*
+!.env.example
+*.log
+
+# Build output
+dist/
+build/
+coverage/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+/public/add8.css
+/artifacts/frontend-parity/
+
+# Editor and OS files
+.vscode/*.local
+.DS_Store
+Thumbs.db
+.editorconfig
+.vscode/
+
+.vercel
+.env*
+
+# Archived files (kept locally, recover tracked ones from git history)
+/archive/
